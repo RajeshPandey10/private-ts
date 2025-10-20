@@ -1,6 +1,6 @@
 import { useSelector } from "react-redux";
 import Hero from "../components/Hero";
-import ProductQueryDebug from "../components/products/ProductQueryDebug";
+
 import type { RootState } from "../redux/store";
 
 const Home = () => {
@@ -15,7 +15,7 @@ const Home = () => {
 
       {/* React Query Advanced Demo - remove this in production */}
       <div className="mx-12 my-8">
-        <ProductQueryDebug />
+      
       </div>
     </>
   );
