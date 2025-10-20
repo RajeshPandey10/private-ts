@@ -22,6 +22,7 @@ import LoadingSpinner from "./components/LoadingSpinner";
 import { useSelector } from "react-redux";
 import type { RootState } from "./redux/store";
 import { Toaster } from "react-hot-toast";
+import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 
 const App = () => {
   const isAuth = useSelector((state: RootState) => state.auth.isAuth); //if we want to call the state then we have to use useSelector
@@ -31,6 +32,8 @@ const App = () => {
       <Suspense fallback={<LoadingSpinner />}>
         <Routes user={isAuth} />
       </Suspense>
+      {/* React Query DevTools - only shows in development */}
+      <ReactQueryDevtools initialIsOpen={false} />
     </>
   );
 };
